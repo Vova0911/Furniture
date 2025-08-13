@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/Gilroy-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Gilroy-Medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/Gilroy-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>Home Page</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1755114760431"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1755114760431">
+		<link rel="preload" as="style" href="./css/webfonts.min.css">
+		<link rel="stylesheet" media="print" onload="this.onload=null;this.removeAttribute('media');" href="./css/webfonts.min.css">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<div class="header__logo">Panto</div>
+					<div class="header__menu menu">
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="#" class="menu__link menu__link--active">Furniture</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Shop</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">About Us</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" class="menu__link">Contact</a>
+								</li>
+							</ul>
+						</nav>
+					</div>
+					<div class="header__actions">
+						<button class="header__basket --icon-bag"></button>
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+					</div>
+					<!-- <include src="@components/layout/menu/menu.html" locals='{"active":"Home"}'></include> -->
+				</div>
+				<section class="hero">
+					<div class="hero__container">
+						<div class="hero__content">
+							<div class="hero__body">
+								<div class="hero__modern modern-hero">
+									<h1 class="modern-hero__title">Make your interior more minimalistic & modern</h1>
+									<p class="modern-hero__text">
+										Turn your room with panto into a lot more minimalist and modern with ease and speed
+									</p>
+									<form action="" class="modern-hero__form">
+										<input placeholder="Search furniture" autocomplete="off" type="text" class="modern-hero__input">
+										<button class="modern-hero__search --icon-search"></button>
+									</form>
+								</div>
+							</div>
+							<div class="hero__dot"></div>
+						</div>
+					</div>
+				</section>
+			</header>
+			<main class="page">
+				<section class="choosing">
+					<div class="choosing__container">
+						<div class="choosing__body">
+							<h2 class="choosing__title">Why Choosing Us</h2>
+							<article class="choosing__content content-choosing">
+								<div class="content-choosing__title">
+									<h3>Luxury facilities</h3>
+								</div>
+								<div class="content-choosing__text">
+									<p>
+										The advantage of hiring a workspace with us is that givees you comfortable service and
+                            all-around facilities.
+									</p>
+								</div>
+								<a href="#" class="content-choosing__link">More Info</a>
+							</article>
+							<article class="choosing__content content-choosing">
+								<div class="content-choosing__title">
+									<h3>Affordable Price</h3>
+								</div>
+								<div class="content-choosing__text">
+									<p>
+										You can get a workspace of the highst quality at an affordable price and still enjoy the
+                            facilities that are oly here.
+									</p>
+								</div>
+								<a href="#" class="content-choosing__link">More Info</a>
+							</article>
+							<article class="choosing__content content-choosing">
+								<div class="content-choosing__title">
+									<h3>Many Choices</h3>
+								</div>
+								<div class="content-choosing__text">
+									<p>
+										We provide many unique work space choices so that you can choose the workspace to your
+                            liking.
+									</p>
+								</div>
+								<a href="#" class="content-choosing__link">More Info</a>
+							</article>
+						</div>
+					</div>
+				</section>
+				<section class="products">
+					<div class="products__container">
+						<h2 class="products__title">Best Selling Product</h2>
+						<div class="products__tabs tabs-products">
+							<div class="tabs-products__body">
+								<button data-tab="chair" class="tabs-products__btn">Chair</button>
+								<button data-tab="bed" class="tabs-products__btn">Beds</button>
+								<button data-tab="sofa" class="tabs-products__btn">Sofa</button>
+								<button data-tab="lamp" class="tabs-products__btn">Lamp</button>
+								<button data-tab="all" data-active="" class="tabs-products__btn">All</button>
+							</div>
+						</div>
+						<div class="products__main">
+							<div data-fls-slider="" class="products__slider slider-products swiper">
+								<div class="slider-products__wrapper swiper-wrapper">
+									<article data-tab-value="chair" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-01.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Chair</a>
+											<h3 class="slider-products__title">Sakarias Armchair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">392</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="bed" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-02.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Beds</a>
+											<h3 class="slider-products__title">Baltsar Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">299</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="sofa" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-03.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Sofa</a>
+											<h3 class="slider-products__title">Anjay Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-opacity"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">519</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="lamp" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-04.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Lamp</a>
+											<h3 class="slider-products__title">Nyantuy Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">921</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="chair" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-01.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Chair</a>
+											<h3 class="slider-products__title">Sakarias Armchair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">392</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="bed" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-02.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Beds</a>
+											<h3 class="slider-products__title">Baltsar Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">299</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="sofa" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-03.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Sofa</a>
+											<h3 class="slider-products__title">Anjay Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-opacity"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">519</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="lamp" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-04.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Lamp</a>
+											<h3 class="slider-products__title">Nyantuy Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">921</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="chair" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-01.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Chair</a>
+											<h3 class="slider-products__title">Sakarias Armchair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">392</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="bed" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-02.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Beds</a>
+											<h3 class="slider-products__title">Baltsar Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">299</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="sofa" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-03.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Sofa</a>
+											<h3 class="slider-products__title">Anjay Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-opacity"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">519</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+									<article data-tab-value="lamp" class="slider-products__card swiper-slide">
+										<a href="#products" class="slider-products__card-link"></a>
+										<div class="slider-products__photo">
+											<picture>
+												<img alt="Image" src="./assets/img/products/chair-04.webp">
+											</picture>
+										</div>
+										<div class="slider-products__desc">
+											<a href="#" class="slider-products__category">Lamp</a>
+											<h3 class="slider-products__title">Nyantuy Chair</h3>
+											<div class="slider-products__rating">
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+												<div class="slider-products__item --icon-star-full"></div>
+											</div>
+											<div class="slider-products__footer">
+												<div class="slider-products__price" data-value="$">921</div>
+												<button class="slider-products__btn --icon-plus"></button>
+											</div>
+										</div>
+									</article>
+								</div>
+								<button class="swiper-button-prev slider-products__button --icon-arrow-left-dark"></button>
+								<button class="swiper-button-next slider-products__button --icon-arrow-left-dark"></button>
+							</div>
+						</div>
+						<div class="products__link-item">
+							<a href="#" class="products__link">View All</a>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container footer__container--small">
+					<div class="footer__grid">
+						<div class="footer__desc">
+							<a href="#" class="footer__logo">Panto</a>
+							<p>
+								The advantage of hiring a workspace with us is that givees you comfortable service and all-around
+                    facilities.
+							</p>
+						</div>
+						<div class="footer__nav footer__nav--services">
+							<ul class="footer__column">
+								<li>
+									<p>Services</p>
+								</li>
+								<li>
+									<a href="#" class="footer__link">Email Marketing</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">Campaigns</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">Branding</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer__nav footer__nav--furniture">
+							<ul class="footer__column">
+								<li>
+									<p>Furniture</p>
+								</li>
+								<li>
+									<a href="#" class="footer__link">Beds</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">Chair</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">All</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="footer__row">
+						<div class="footer__copyright">Copyright © 2021</div>
+						<div class="footer__links">
+							<a href="#">Terms & Conditions</a>
+							<a href="#">Privacy Policy</a>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
